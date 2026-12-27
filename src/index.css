@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-blue-400: #e8c875;
+  --color-blue-500: #b89542;
+  --color-blue-600: #b5122b;
+  --color-blue-700: #850d20;
+
+  --color-slate-50: #faf7f2;
+  --color-slate-100: #f2ece3;
+  --color-slate-200: #e2d4b8;
+  --color-slate-300: #cdbb96;
+  --color-slate-400: #b0a79a;
+  --color-slate-500: #756b60;
+  --color-slate-600: #51483e;
+  --color-slate-700: #393126;
+  --color-slate-800: #1b1917;
+  --color-slate-900: #101010;
+  --color-slate-950: #080808;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  letter-spacing: -0.02em;
+}
+
+button, a, input, select {
+  transition: all 0.2s ease;
+}
+
+nav a:hover {
+  color: #d4af37;
+}
+
+button:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+
+input:focus, select:focus {
+  outline: 2px solid #d4af37;
+  outline-offset: 2px;
+}
+
+::selection {
+  background: #b5122b;
+  color: white;
+}
+main {
+  min-height: 80vh;
+}
+
+main h1 {
+  font-weight: 400;
+  font-size: clamp(2.25rem, 4vw, 3rem);
+}
+
+main h1::after {
+  content: '';
+  display: block;
+  width: 55px;
+  height: 2px;
+  background: linear-gradient(90deg, #b5122b, #d4af37);
+  margin-top: 16px;
+  margin-bottom: 12px;
+}
+
+main section h1 {
+  font-size: clamp(3.75rem, 7vw, 6rem);
+}
+
+main section h1::after {
+  display: none;
+}
+
+.dark body {
+  color-scheme: dark;
+}
+
+.dark main {
+  background-image: radial-gradient(
+    ellipse at top right,
+    rgba(181, 18, 43, 0.07),
+    transparent 50%
+  );
+}
+
+tbody tr:hover {
+  background-color: rgba(212, 175, 55, 0.06);
+}
+
+thead th {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 12px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #9e803b;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #161616;
+}
