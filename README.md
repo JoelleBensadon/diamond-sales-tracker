@@ -128,34 +128,33 @@ All 14 automated tests passed, and the production build completed successfully d
 - public/diamonds – Diamond images
 - screenshots – Application screenshots
 
+
 ## Screenshots
-EOF
 
-python3 - <<'PY'
-from pathlib import Path
-from urllib.parse import quote
+### Home Page
+![Home Page](screenshots/Screenshot%202026-12-29%20at%206.16.41%E2%80%AFPM.png)
 
-titles = [
-"Home Page",
-"Login Page",
-"Dashboard",
-"Inventory",
-"Add Diamond Form",
-"Mobile View",
-"Vercel Deployment"
-]
+### Login Page
+![Login Page](screenshots/Screenshot%202026-12-29%20at%206.17.09%E2%80%AFPM.png)
 
-files = sorted(Path("screenshots").glob("*.png"))
+### Dashboard
+![Dashboard](screenshots/Screenshot%202026-12-29%20at%206.17.40%E2%80%AFPM.png)
 
-with open("README.md", "a") as readme:
-for title, file in zip(titles, files):
-readme.write(f"\n### {title}\n\n")
-readme.write(f"![{title}]({quote(str(file))})\n")
+### Inventory
+![Inventory](screenshots/Screenshot%202026-12-29%20at%206.17.58%E2%80%AFPM.png)
 
-    readme.write("""
+### Add Diamond Form
+![Add Diamond](screenshots/Screenshot%202026-12-29%20at%206.18.08%E2%80%AFPM.png)
+
+### Mobile View
+![Mobile View](screenshots/Screenshot%202026-12-29%20at%206.22.32%E2%80%AFPM.png)
+
+### Vercel Deployment
+![Vercel Deployment](screenshots/Screenshot%202026-12-29%20at%206.22.51%E2%80%AFPM.png)
+
 ## Project Limitations
 
-This application uses fictional inventory data and demonstration accounts. Diamond images are representative. The deployed SQLite database may reset when the Render service restarts or redeploys because its filesystem is ephemeral.
+This application uses fictional inventory data and demonstration accounts. Diamond images are representative. The deployed SQLite database may reset when the Render service restarts or redeploys.
 
 ## Author
 
@@ -166,5 +165,3 @@ Touro University
 MCON 505 – Front-End Frameworks
 
 Fall 2026
-""")
-PY
